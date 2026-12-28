@@ -2,7 +2,7 @@
   <img src="./assets/arma-hero.svg" width="240" alt="Ilustrasi Developer Arma Wijaya" />
 </p>
 
-<h2 align="center"><em>Salamaki!</em> Saya Arma Wijaya — Armawjy</h2>
+<h2 align="center"><em>Salamaki!</em> Saya Arma Wijaya </h2>
 
 Saya **Arma Wijaya** (**Armawjy**), mahasiswa **Teknik Informatika** di **Universitas Teknologi Akba Makassar (UNITAMA)** dari **Makassar, Indonesia**. Saya fokus membangun aplikasi web full-stack menggunakan **Laravel 12**, **React**, **TypeScript**, **Tailwind CSS**, **Svelte**, dan **MySQL**, mengembangkan sistem **Computer Vision & AI** berbasis **Python**, **YOLOv8**, **ByteTrack**, dan **Fuzzy Sugeno**, membuat aplikasi **Android Kotlin**, serta mengelola server mandiri dengan **Proxmox VE & Tailscale**.
 
