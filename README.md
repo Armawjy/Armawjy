@@ -1,66 +1,66 @@
 <p align="center">
-  <img src="./assets/arma-hero.svg" width="240" alt="Arma Wijaya Developer Illustration" />
+  <img src="./assets/arma-hero.svg" width="240" alt="Ilustrasi Developer Arma Wijaya" />
 </p>
 
-<h2 align="center"><em>Salamaki!</em> I'm Arma Wijaya — aka Armawjy</h2>
+<h2 align="center"><em>Salamaki!</em> Saya Arma Wijaya — Armawjy</h2>
 
-I'm **Arma Wijaya**, an Informatics student at **Universitas Teknologi Akba Makassar (UNITAMA)** from **Makassar, Indonesia**. I enjoy building practical full-stack web platforms with **Laravel 12**, **React**, **TypeScript**, **Tailwind CSS**, and **Svelte**, engineering **Computer Vision** pipelines with **YOLOv8**, **ByteTrack**, and **Fuzzy Sugeno**, developing **Kotlin Android** apps, and managing my own homelab on **Proxmox VE & Tailscale**.
+Saya **Arma Wijaya** (**Armawjy**), mahasiswa **Teknik Informatika** di **Universitas Teknologi Akba Makassar (UNITAMA)** dari **Makassar, Indonesia**. Saya fokus membangun aplikasi web full-stack menggunakan **Laravel 12**, **React**, **TypeScript**, **Tailwind CSS**, **Svelte**, dan **MySQL**, mengembangkan sistem **Computer Vision & AI** berbasis **Python**, **YOLOv8**, **ByteTrack**, dan **Fuzzy Sugeno**, membuat aplikasi **Android Kotlin**, serta mengelola server mandiri dengan **Proxmox VE & Tailscale**.
 
-Over time, I've built real-world systems ranging from an Islamic boarding school QR/GPS attendance platform, school attendance & health risk web apps, an Android motorcycle tracker, to automated retail CCTV productivity monitoring.
+Sejauh ini, saya telah mengerjakan berbagai proyek nyata mulai dari sistem informasi presensi pesantren berbasis QR/GPS/Selfie, sistem presensi sekolah, aplikasi prediksi risiko kesehatan, aplikasi pelacak kilometer motor Android, hingga sistem pemantauan produktivitas karyawan ritel berbasis CCTV otomatis.
 
-> My goal is to **turn real-world problems around me into practical, reliable, and impactful technology**.
+> Tujuan saya adalah **mengubah permasalahan nyata di sekitar kita menjadi solusi teknologi yang praktis, andal, dan bermanfaat**.
 
-### Contact Me
+### Hubungi Saya
 
 <p>
   <a href="https://github.com/Armawjy">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Armawjy" />
   </a>
   <a href="https://www.instagram.com/armwjy_/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Arma Wijaya" />
   </a>
   <a href="mailto:Suprianto16.S.Pd@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Arma Wijaya" />
   </a>
 </p>
 
-### Another Developer From "Kota Daeng"
+### Developer dari "Kota Daeng"
 
-- 🔭 I'm currently building a **Retail Employee Productivity Monitoring System** using **YOLOv8**, **ByteTrack**, and **Fuzzy Sugeno** connected to **Dahua CCTV/DVR** RTSP streams.
-- 🌱 Exploring modern full-stack architecture (**Laravel 12**, **React + TypeScript**, **FastAPI**) and self-hosted deployments.
-- 🖥️ Running a personal homelab with **Proxmox VE** and **Tailscale** Subnet Router & Funnel for secure remote access.
-- 🎓 Informatics Student at **Universitas Teknologi Akba Makassar (UNITAMA)**.
-- 🤝 Open to collaborating with fellow developers on **Web**, **AI / Computer Vision**, **Android**, and **Networking** projects.
-- ⚡ Fun fact: Turning late-night ideas, CCTV feeds, and clean code into working tools from Makassar, Indonesia.
+- 🔭 **Sedang dikerjakan:** Sistem Pemantauan Produktivitas Karyawan Ritel menggunakan **YOLOv8**, **ByteTrack**, dan **Fuzzy Sugeno** yang terhubung langsung ke stream RTSP **CCTV/DVR Dahua**.
+- 🌱 **Sedang dipelajari:** Arsitektur web modern (**Laravel 12**, **React + TypeScript**, **FastAPI**) dan deployment aplikasi mandiri.
+- 🖥️ **Homelab pribadi:** Menjalankan server lokal berbasis **Proxmox VE** dengan akses jarak jauh aman melalui **Tailscale Subnet Router & Funnel**.
+- 🎓 Mahasiswa **Teknik Informatika** di **Universitas Teknologi Akba Makassar (UNITAMA)**.
+- 🤝 Terbuka untuk diskusi, belajar bareng, dan kolaborasi proyek **Web**, **AI / Computer Vision**, **Android**, maupun **Jaringan Server**.
+- ⚡ Fakta singkat: Mengubah ide tengah malam, rekaman CCTV, dan baris kode menjadi alat yang benar-benar terpakai dari Makassar, Indonesia.
 
-### What I Work On
+### Bidang yang Saya Kerjakan
 
-**🌐 Full-Stack Web Applications**
-- Built role-based SPA & monolithic web platforms using **Laravel 12**, **PHP**, **React**, **TypeScript**, **Tailwind CSS**, **Svelte**, and **MySQL / SQLite**.
-- Shipped school & pesantren attendance systems with **QR Code scanning**, **GPS geofencing**, **selfie verification**, leave approvals, and **Excel / PDF** reporting.
+**🌐 Aplikasi Web Full-Stack**
+- Membangun aplikasi web berbasis role (SPA & monolitik) dengan **Laravel 12**, **PHP**, **React**, **TypeScript**, **Tailwind CSS**, **Svelte**, serta database **MySQL / SQLite**.
+- Mengembangkan sistem presensi sekolah & pondok pesantren lengkap dengan **scan QR Code**, **validasi GPS**, **foto selfie**, persetujuan izin, dan **export Excel / PDF**.
 
-**👁️ Computer Vision & Intelligent Systems**
-- Developed automated person detection and tracking pipelines on CCTV footage using **Python**, **YOLOv8**, **ByteTrack**, and **OpenCV**.
-- Applied **Zero-Order Sugeno Fuzzy Inference** for measurable productivity scoring and evaluation.
+**👁️ Computer Vision & Sistem Cerdas**
+- Mengolah video CCTV untuk deteksi dan pelacakan manusia secara otomatis memakai **Python**, **YOLOv8**, **ByteTrack**, dan **OpenCV**.
+- Menerapkan **Fuzzy Inference System (Sugeno Orde-Nol)** untuk menghitung dan mengevaluasi skor produktivitas kerja secara terukur.
 
-**📱 Android Mobile & Geo/Health Apps**
-- Built **Kotlin** Android utility apps (`MotorTrackeryamaha`) for tracking motorcycle mileage and maintenance intervals.
-- Created web-based geographic mapping apps and health risk prediction tools.
+**📱 Aplikasi Mobile Android & Web Tematik**
+- Mengembangkan aplikasi utilitas Android dengan **Kotlin** (`MotorTrackeryamaha`) untuk pencatatan kilometer dan jadwal perawatan motor.
+- Membangun aplikasi pemetaan informasi geografis dan aplikasi prediksi risiko kesehatan berbasis web.
 
-**🖥️ Homelab, Server & CCTV Networking**
-- Self-hosting web and AI services on **Proxmox VE** virtual machines & containers.
-- Configuring secure remote access via **Tailscale** (Subnet Router & Funnel) and live **RTSP** video ingestion from **Dahua DVR** devices.
+**🖥️ Homelab, Server & Jaringan CCTV**
+- Mengelola virtual machine & container untuk layanan web dan AI secara mandiri di **Proxmox VE**.
+- Mengatur konektivitas jaringan jarak jauh aman menggunakan **Tailscale** (Subnet Router & Funnel) dan integrasi stream **RTSP DVR Dahua**.
 
-### Highlighted Projects
+### Proyek Unggulan
 
-| Project | Stack | Description |
+| Proyek | Teknologi | Deskripsi |
 | :--- | :--- | :--- |
-| [pondok-presensi](https://github.com/Armawjy/pondok-presensi) | `Laravel 12 · React · TypeScript · MySQL` | Full-stack Islamic boarding school attendance & prayer tracking system (QR, GPS, Selfie, Excel/PDF) |
-| [ulul-albab](https://github.com/Armawjy/ulul-albab) | `Svelte · Web` | Web platform for Pesantren Ulul Albab Makassar |
-| [MotorTrackeryamaha](https://github.com/Armawjy/MotorTrackeryamaha) | `Kotlin · Android` | Android motorcycle mileage & service tracking app |
-| [smpn19-presensi](https://github.com/Armawjy/smpn19-presensi) | `Laravel · Blade` | Digital attendance web application for SMPN 19 |
-| [prediksi-risiko-kesehatan](https://github.com/Armawjy/prediksi-risiko-kesehatan) | `Web · Health Tech` | Health risk prediction web application |
-| **Retail CCTV Productivity AI** *(Private)* | `Python · YOLOv8 · ByteTrack · Fuzzy Sugeno` | Automated employee productivity monitoring via Dahua DVR RTSP stream |
+| [pondok-presensi](https://github.com/Armawjy/pondok-presensi) | `Laravel 12 · React · TypeScript · MySQL` | Sistem informasi presensi & ibadah pondok pesantren (QR, GPS, Selfie, Excel/PDF) |
+| [ulul-albab](https://github.com/Armawjy/ulul-albab) | `Svelte · Web` | Platform web untuk Pesantren Ulul Albab Makassar |
+| [MotorTrackeryamaha](https://github.com/Armawjy/MotorTrackeryamaha) | `Kotlin · Android` | Aplikasi Android pelacak kilometer & perawatan sepeda motor |
+| [smpn19-presensi](https://github.com/Armawjy/smpn19-presensi) | `Laravel · Blade` | Aplikasi presensi digital berbasis web untuk SMPN 19 |
+| [prediksi-risiko-kesehatan](https://github.com/Armawjy/prediksi-risiko-kesehatan) | `Web · Health Tech` | Aplikasi web untuk prediksi risiko kesehatan |
+| **Retail CCTV Productivity AI** *(Privat)* | `Python · YOLOv8 · ByteTrack · Fuzzy Sugeno` | Pemantauan produktivitas karyawan otomatis melalui stream RTSP DVR Dahua |
 
 ### Tech Stack
 
@@ -90,13 +90,13 @@ Over time, I've built real-world systems ranging from an Islamic boarding school
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### Stats
+### Statistik GitHub
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Armawjy&theme=github-dark-blue" alt="Armawjy GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Armawjy&theme=github-dark-blue" alt="Streak GitHub Armawjy" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Armawjy&theme=github_dark" alt="Top Languages by Repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Armawjy&theme=github_dark&utcOffset=8" alt="Commits UTC+8 Makassar" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Armawjy&theme=github_dark" alt="Bahasa Teratas Armawjy" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Armawjy&theme=github_dark&utcOffset=8" alt="Waktu Produktif Commit UTC+8 Makassar" />
 </p>
